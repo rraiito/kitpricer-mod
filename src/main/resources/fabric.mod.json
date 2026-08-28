@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "kitpricer",
+  "version": "${version}",
+  "name": "Kit Pricer",
+  "description": "10b10t için kit fiyatlandırma modu",
+  "authors": ["Pricer"],
+  "contact": {},
+  "license": "MIT",
+  "icon": "assets/kitpricer/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "main": [
+      "com.kitpricer.KitPricerMod"
+    ]
+  },
+  "mixins": [],
+  "depends": {
+    "fabricloader": ">=0.15.0",
+    "minecraft": "26.1.2"
+  }
+}
